@@ -7,12 +7,11 @@ This project aims at making a fully playable online version of the board game "T
 * The possibility to chose between Scenarios and to play with Optional rules
 * An in-game text based chat, including private chat between players
 
-The tools used are :
-
-    The Silex Framework
-    The Twig template engine
-    MySQL database (but using PDO so should easily translate to another)
-    Jason Grime's SimpleUser for registration and authorisation
+# The tools :
+* Silex Framework
+* Twig template engine, which is the default for Silex
+* MySQL database (though the use of PDO should make migration to another engine easy)
+* Jason Grime's [Simple User](https://github.com/jasongrimes/silex-simpleuser?source=cc)for registration and authorisation
 
 The following will probably need to be implemented but is currently out of my skillset :
 
