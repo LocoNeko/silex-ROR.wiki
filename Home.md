@@ -8,7 +8,7 @@ This project aims at making a fully playable online version of the board game "T
 * An in-game text based chat, including private chat between players
 
 # The tools :
-* Silex Framework
+* [Silex Framework](http://silex.sensiolabs.org/)
 * Twig template engine, which is the default for Silex
 * MySQL database (though the use of PDO should make migration to another engine easy)
 * Jason Grime's [Simple User](https://github.com/jasongrimes/silex-simpleuser?source=cc)for registration and authorisation
