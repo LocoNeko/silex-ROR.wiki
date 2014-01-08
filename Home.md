@@ -1,12 +1,11 @@
 Welcome to the silex-ROR wiki!
 
-This project aims at making a fully playable online version of the board game "The Republic of Rome" published by Valley Games (originally by Avalon Hill). It uses the [Silex Framework](http://silex.sensiolabs.org/)
+This project aims at making a fully playable online version of the board game "The Republic of Rome" published by Valley Games (originally by Avalon Hill). It uses the [Silex Framework](http://silex.sensiolabs.org/) and is written mostly in PHP.
 
-The goal is to have :
-
-    A full implementation of all the game features, without relying on any other tool
-    All scenarios and Optional rules available
-    In game text-based chat, including secret private chat between players
+# The Goal :
+* A full implementation of all the game features, without relying on any external tool
+* The possibility to chose between Scenarios and to play with Optional rules
+* An in-game text based chat, including private chat between players
 
 The tools used are :
 
