@@ -12,6 +12,10 @@ Here is a list of outstanding tasks :
 Nice-to-have / Lower priority :
 
 * i18n
+* Move away from the current message format, replace it with sprintf. This could have the added benefit of making i18n much easier by replacing :  
+`sprintf('This is a message with %d as a parameter' , $parameter)`  
+with :  
+`sprintf(_('This is a message with %d as a parameter') , $parameter)`  
 * Now that getSpecificCard is done, shouldn't it replace calls to {foreach party { foreach senator {foreach card}}} ???
 * In the Game class,use 'public function foobar()' only for the functions called from Action.php, but turn most other functions in the Game object into private functions.
 * Change logs so that **$user_id** is recorded. That way, if a player looks at the logs, his party & user names can be replaced by "you". This was first corrected the other way around. In order to display log messages properly, user ids should be recorded as {%ID%} and replaced within the log file by passing a list of players to the display function. This list is essentially NOT needed when WRITING the log, just when displaying it.
