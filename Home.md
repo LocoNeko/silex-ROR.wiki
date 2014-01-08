@@ -5,7 +5,7 @@ This project aims at making a fully playable online version of the board game "T
 ## The Goal :
 * A full implementation of all the game features, without relying on any external tool
 * The possibility to chose between Scenarios and to play with Optional rules
-* An in-game text based chat, including private chat between players
+* An in-game text based chat, for public & private chat between players
 
 ## The tools :
 * [Silex Framework](http://silex.sensiolabs.org/)
