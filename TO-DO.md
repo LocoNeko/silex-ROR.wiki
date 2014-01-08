@@ -16,21 +16,7 @@ Nice-to-have / Lower prioriry :
 * In the Game class,use 'public function foobar()' only for the functions called from Action.php, but turn most other functions in the Game object into private functions.
 * Change logs so that **$user_id** is recorded. That way, if a player looks at the logs, his party & user names can be replaced by "you". This was first corrected the other way around. In order to display log messages properly, user ids should be recorded as {%ID%} and replaced within the log file by passing a list of players to the display function. This list is essentially NOT needed when WRITING the log, just when displaying it.
 
-Ratchet (PHP)
 
-    Follow these instructions : http://socketo.me/docs/push
-    Note on ZMQ install : add /etc/php5/cli/conf.d/20-zmq.ini and restart php5-fpm
-
-I have created/modified 4 files :
-
-    /bin/push-server : This is the server, to be run from the command line. It has the port, the callback function, and calls the PUSHER class
-    /Ratchet/Pusher.php : The class called by the server, which subscribes to the connection and has the function onAction($entry) used to broadcast data to all clients
-    ROR/Action.php has been modified to send data when anything happens. Currently in the log function, could/should be moved to the Action function
-    views/layout.twig has been modified to connect to the web socket, and handle the client-side subscription and action (which should conditionally reload the page)
-
-TO DO : data should be a list of {user_id}. If a user_id is in a list, it means the data just sent has an effect on that user's game state (his screen should be refreshed).
-
-The pusher has a game_id, so only clients connected to this game can push and pull changes affecting it. Basically, other games can go on, this won't affect the state of those clients.
 
     Events * *************
 
