@@ -16,34 +16,46 @@ Nice-to-have / Lower prioriry :
 * In the Game class,use 'public function foobar()' only for the functions called from Action.php, but turn most other functions in the Game object into private functions.
 * Change logs so that **$user_id** is recorded. That way, if a player looks at the logs, his party & user names can be replaced by "you". This was first corrected the other way around. In order to display log messages properly, user ids should be recorded as {%ID%} and replaced within the log file by passing a list of players to the display function. This list is essentially NOT needed when WRITING the log, just when displaying it.
 
+### Events
 
+* TO DO - 161;Ally Deserts;Roman Auxiliary Deserts; COMBAT PHASE
+*  DONE - 162;Allied Enthusiasm;Extreme Allied Enthusiasm; REVENUE PHASE
+*  DONE - 163;Barbarian Raids;Barbarian Raids Increase; REVENUE PHASE
+*   80% - 164;Drought;Severe Drought;
+* TO DO - 165;Enemy Leader Dies;Enemy Sues For peace; (END OF) FORUM PHASE
+* TO DO - 166;Enemy's Ally Deserts;Enemy Mercenaries Desert; COMBAT PHASE
+* TO DO - 167;Epidemic;Foreign Epidemic; IMMEDIATE
+* TO DO - 168;Evil Omens;More Evil Omens; IMMEDIATE
+*  DONE - 169;Internal Disorder;Increased Internal Disorder; REVENUE PHASE
+* TO DO - 170;Manpower Shortage;Increased Manpower Shortage; SENATE PHASE
+* TO DO - 171;Mob Violence;More Mob Violence; IMMEDIATE
+* TO DO - 172;Natural Disaster;Widespread Natural Disaster; IMMEDIATE
+* TO DO - 173;New Alliance;Another New Alliance; (END OF)SENATE PHASE
+* TO DO - 174;Pretender Emerges;Pretender Victorious; NEXT ACTIVE WAR
+* TO DO - 175;Refuge;Rise From Refuge; COMBAT PHASE
+* TO DO - 176;Rhodian Maritime Alliance; IMMEDIATE (can be rejected during SENATE PHASE)
+* TO DO - 177;Storm At Sea;Another Storm At Sea; IMMEDIATE
+* TO DO - 178;Trial Of Verres -70BC;Another Corruption Trial; REVENUE PHASE
 
-    Events * *************
+### Setup
 
-TO DO - 161;Ally Deserts;Roman Auxiliary Deserts; COMBAT PHASE DONE - 162;Allied Enthusiasm;Extreme Allied Enthusiasm; REVENUE PHASE *DONE - 163;Barbarian Raids;Barbarian Raids Increase; REVENUE PHASE *80% - 164;Drought;Severe Drought; TO DO - 165;Enemy Leader Dies;Enemy Sues For peace; (END OF) FORUM PHASE TO DO - 166;Enemy's Ally Deserts;Enemy Mercenaries Desert; COMBAT PHASE TO DO - 167;Epidemic;Foreign Epidemic; IMMEDIATE TO DO - 168;Evil Omens;More Evil Omens; IMMEDIATE *DONE - 169;Internal Disorder;Increased Internal Disorder; REVENUE PHASE TO DO - 170;Manpower Shortage;Increased Manpower Shortage; SENATE PHASE TO DO - 171;Mob Violence;More Mob Violence; IMMEDIATE TO DO - 172;Natural Disaster;Widespread Natural Disaster; IMMEDIATE TO DO - 173;New Alliance;Another New Alliance; (END OF)SENATE PHASE TO DO - 174;Pretender Emerges;Pretender Victorious; NEXT ACTIVE WAR TO DO - 175;Refuge;Rise From Refuge; COMBAT PHASE TO DO - 176;Rhodian Maritime Alliance; IMMEDIATE (can be rejected during SENATE PHASE) TO DO - 177;Storm At Sea;Another Storm At Sea; IMMEDIATE TO DO - 178;Trial Of Verres -70BC;Another Corruption Trial; REVENUE PHASE
+* Conflicts : change provinces names to provinces numbers
 
-    Setup * *************
+### Revenue
 
-TO DO :
+* Remove events that expire at the beginning of the forum phase : Should a flag be created in the event file ?
+* Rebel legions maintenance.
 
-    Other scenarios
-    Conflicts : change provinces names to provinces numbers
+### Forum
 
-    Revenue * *************
+* Finish events (forum_rollEvent)
+* Wars and Leaders don't go to forum
 
-TO DO :
+### Population
 
-    Remove events that expire at the beginning of the forum phase : Should I create a flag in the event file ?
-    Rebel legions maintenance.
+### Senate
 
-    Forum * *************
+### Combat
 
-TO DO :
-
-    Finish events (forum_rollEvent)
-    Wars and Leaders don't go to forum
-
-*Population *
-
-    Senate * ************
+### Revolution
 
