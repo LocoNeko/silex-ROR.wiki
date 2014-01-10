@@ -58,6 +58,7 @@ with :
 ### Population
 
 ### Senate
+To re-order the list for voting order, use drag-and-drop reoder : http://tech.pro/tutorial/688/javascript-tutorial-drag-drop-lists
 
 ### Combat
 
