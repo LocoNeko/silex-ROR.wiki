@@ -1,0 +1,20 @@
+16 Types of proposals :
+Consuls,Pontifex Maximus,Dictator,Censor,Prosecutions,Governors,Concessions,Land bills,Forces,Garrison,Deploy,Recall Proconsul,Recall Pontifex,Priests,Consul for life,Minor
+
+Details :
+
+### Consuls.
+**3 Parameters** : Senator 1, Senator 2, Senator who is Rome Consul
+* Propose a pair  
+* Once a pair is accepted, the 2 senators agrees between themselves who will be what, or roll dice if can't agree (This is not a proposal)  
+
+### Dictator :  
+* Both consuls agree to appoint (This is not a proposal)  
+* OR President calls for an election  
+
+> Dictator appoints MoH (This is not a proposal)  
+
+### Censor :  
+* Is elected automatically if there is no choice left  
+
+### Prosecutions :  
