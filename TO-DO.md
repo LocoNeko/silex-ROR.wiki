@@ -58,8 +58,10 @@ with :
 ### Population
 
 ### Senate
+_Under way_  
 
 ### Combat
+_Not started_  
 
 ### Revolution
-
+_Not started_  
