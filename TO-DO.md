@@ -6,7 +6,8 @@ Here is a list of outstanding tasks :
 * Improve Chat
 * Variants : Implement Pontifex first
 * Other scenarios
-* Create a "pay ransom" interface in the action_captives.twig screen
+* Create a "pay ransom" interface in the action_captives.twig screen  
+* Should the layout be moved to jQuery UI (e.g. Swanky purse theme) ?
 
 Nice-to-have / Lower priority :
 
@@ -59,6 +60,10 @@ with :
 
 ### Senate
 _Under way_  
+* Must finish Voting  
+* Then handle Assassination  
+* Then tribunes  
+* Finally, handle all types of proposals  
 
 ### Combat
 _Not started_  
