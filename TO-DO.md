@@ -4,7 +4,6 @@ Here is a list of outstanding tasks :
 
 * Move display logic away from Twig templates and into the Game object : Only forum left (biggest one)
 * Improve Chat
-* Provinces need new properties : 'land', 'fleet', and 'frontier'
 * Variants : Implement Pontifex first
 * Other scenarios
 * Create a "pay ransom" interface in the action_captives.twig screen
@@ -44,6 +43,7 @@ with :
 ### Setup
 
 * Conflicts : change provinces names to provinces numbers
+* Provinces need new properties : 'land', 'fleet', and 'frontier'  
 
 ### Revenue
 
