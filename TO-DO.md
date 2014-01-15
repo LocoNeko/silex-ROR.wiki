@@ -59,8 +59,7 @@ with :
 ### Population
 
 ### Senate
-_Under way_  
-* Must finish Voting  
+* Finish Voting  
 * Then handle Assassination  
 * Then tribunes  
 * Finally, handle all types of proposals  
