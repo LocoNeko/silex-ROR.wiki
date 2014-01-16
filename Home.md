@@ -15,4 +15,4 @@ This project aims at making a fully playable online version of the board game "T
 * [Ratchet](http://socketo.me/) to implement Web Sockets
 
 ## Links :
-[TO DO](https://github.com/LocoNeko/silex-ROR/wiki/TO-DO)
+* [TO DO](https://github.com/LocoNeko/silex-ROR/wiki/TO-DO)
