@@ -13,3 +13,5 @@ This project aims at making a fully playable online version of the board game "T
 * MySQL database (though the use of PDO should make migration to another engine easy)
 * Jason Grime's [Simple User](https://github.com/jasongrimes/silex-simpleuser?source=cc) for registration and authorisation
 * [Ratchet](http://socketo.me/) to implement Web Sockets
+
+## TO DO : [here](https://github.com/LocoNeko/silex-ROR/wiki/TO-DO)
