@@ -1,7 +1,20 @@
 16 Types of proposals :  
 * Consuls
 * Pontifex Maximus
-* Dictator,Censor,Prosecutions,Governors,Concessions,Land bills,Forces,Garrison,Deploy,Recall Proconsul,Recall Pontifex,Priests,Consul for life,Minor
+* Dictator
+* Censor
+* Prosecutions
+* Governors
+* Concessions
+* Land bills
+* Forces
+* Garrison
+* Deploy
+* Recall Proconsul
+* Recall Pontifex
+* Priests
+* Consul for life
+* Minor  
 
 Extra status :
 * Unanimous defeat : tells us to solve the way the Presiding Magistrate handles his defeat before proceeding
