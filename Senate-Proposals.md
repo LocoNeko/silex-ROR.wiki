@@ -4,20 +4,20 @@ Consuls,Pontifex Maximus,Dictator,Censor,Prosecutions,Governors,Concessions,Land
 Extra status :
 * Unanimous defeat : tells us to solve the way the Presiding Magistrate handles his defeat before proceeding
 
-## Details :
+# Details :
 
-### Consuls.
+## Consuls.
 **4 Parameters** : Senator 1, Senator 2, Rome Consul Senator, Field Consul Senator
 * Propose a pair  
 * Once a pair is accepted, the 2 senators agrees between themselves who will be what, or roll dice if can't agree (This is not a proposal)  
 
-### Dictator :  
+## Dictator :  
 * Both consuls agree to appoint (This is not a proposal)  
 * OR President calls for an election  
 
 > Dictator appoints MoH (This is not a proposal)  
 
-### Censor :  
+## Censor :  
 * Is elected automatically if there is no choice left  
 
-### Prosecutions :  
+## Prosecutions :  
