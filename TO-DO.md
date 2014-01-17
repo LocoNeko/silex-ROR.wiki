@@ -11,7 +11,7 @@ Here is a list of outstanding tasks :
 
 Nice-to-have / Lower priority :
 
-* i18n : currently doing Game.php line 1720 (function revenue_View)
+* i18n : currently doing Game.php line 1970 (function forum_rollEvent)
 * Move away from the current message format, replace it with sprintf. This could have the added benefit of making i18n much easier by replacing :  
 `sprintf('This is a message with %d as a parameter' , $parameter)`  
 with :  
