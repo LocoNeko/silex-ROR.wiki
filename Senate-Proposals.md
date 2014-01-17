@@ -4,7 +4,7 @@ Consuls,Pontifex Maximus,Dictator,Censor,Prosecutions,Governors,Concessions,Land
 Extra status :
 * Unanimous defeat : tells us to solve the way the Presiding Magistrate handles his defeat before proceeding
 
-Details :
+## Details :
 
 ### Consuls.
 **4 Parameters** : Senator 1, Senator 2, Rome Consul Senator, Field Consul Senator
