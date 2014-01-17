@@ -17,7 +17,8 @@ Nice-to-have / Lower priority :
 with :  
 `sprintf(_('This is a message with %d as a parameter') , $parameter)`  
 * Now that `getSpecificCard()` is done, shouldn't it replace calls to `{foreach party { foreach senator {foreach card}}}` ???
-* In the Game class,use 'public function foobar()' only for the functions called from Action.php, but turn most other functions in the Game object into private functions.
+* In the Game class,use 'public function foobar()' only for the functions called from Action.php, but turn most other functions in the Game object into private functions.  
+* Check why "Era Ends" is in the discard
 
 ### Events
 
