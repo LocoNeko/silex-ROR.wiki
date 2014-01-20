@@ -17,3 +17,4 @@ This project aims at making a fully playable online version of the board game "T
 ## Pages :
 * [TO DO](https://github.com/LocoNeko/silex-ROR/wiki/TO-DO)
 * [Senate proposals](https://github.com/LocoNeko/silex-ROR/wiki/Senate-Proposals)
+* [Web sockets](https://github.com/LocoNeko/silex-ROR/wiki/Web-Sockets)
