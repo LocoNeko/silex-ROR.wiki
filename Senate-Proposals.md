@@ -24,11 +24,14 @@ Extra status :
 ## Consuls.
 **4 Parameters** : Senator 1, Senator 2, Rome Consul Senator, Field Consul Senator
 * Propose a pair  
-* Once a pair is accepted, the 2 senators agrees between themselves who will be what, or roll dice if can't agree (This is not a proposal)  
+> Once a pair is accepted, the 2 senators agrees between themselves who will be what, or roll dice if can't agree (This is not a proposal)  
 
 ## Dictator :  
+* First of all, conditions must be fulfilled (3+ active wars OR 1 war of 20+ strength)  
 * Both consuls agree to appoint (This is not a proposal)  
 * OR President calls for an election  
+* OR Any player with a tribune calls for an election
+* The phase should not change before both the president AND players with tribunes have had a chance to propose a dictator  
 
 > Dictator appoints MoH (This is not a proposal)  
 
