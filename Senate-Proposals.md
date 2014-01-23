@@ -37,6 +37,12 @@ Extra status :
 > DECISION: Dictator appoints MoH (This is not a proposal)  
 
 ## Censor :  
+* Must have a prior consul marker  
+* May succeed himself  
 * Is elected automatically if there is no choice left  
+* Temporarily accessible to all senators if no prior consuls present  
 
 ## Prosecutions :  
+* Censor is president  
+* 2 minor or 1 major  
+* Unanimous defeat applies : stepping down means ending prosecutions  
