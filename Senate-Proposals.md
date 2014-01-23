@@ -24,6 +24,7 @@ Extra status :
 ## Consuls.
 **4 Parameters** : Senator 1, Senator 2, Rome Consul Senator, Field Consul Senator
 * Propose a pair  
+
 > Once a pair is accepted, the 2 senators agrees between themselves who will be what, or roll dice if can't agree (This is not a proposal)  
 
 ## Dictator :  
