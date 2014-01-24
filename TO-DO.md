@@ -61,8 +61,9 @@ with :
 
 ### Senate
 * Finish Voting  
-* Then handle Assassination  
-* Then tribunes  
+* Handle Assassination  
+* Handle tribunes  
+* Repopulating Rome to be checked after each death (assassination, major prosecution, special assassination prosecution) and governor election
 * Finally, handle all types of proposals  
 
 ### Combat
