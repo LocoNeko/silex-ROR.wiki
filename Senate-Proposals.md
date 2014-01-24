@@ -63,7 +63,7 @@ Extra status :
 Proposals below are optional and can be conducted in any order
 
 ### Concessions :
-** 2X Parameters** : Senator1, Province1, Senator2, Province2, ... ,SenatorX, ProvinceX
+**2X Parameters** : Senator1, Province1, Senator2, Province2, ... ,SenatorX, ProvinceX
 
 * Can be grouped
 * Can only be proposed once per Senate phase, flip them if rejected
