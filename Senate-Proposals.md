@@ -30,6 +30,7 @@ Extra status :
 > **DECISION**: Once a pair is accepted, the 2 senators agrees between themselves who will be what, or roll dice if can't agree (This is not a proposal)  
 
 ## Dictator :  
+**2 Parameters** : Senator, MoH
 * First of all, conditions must be fulfilled (3+ active wars OR 1 war of 20+ strength)  
 * Both consuls agree to appoint (This is not a proposal)  
 * OR President calls for an election  
@@ -39,12 +40,14 @@ Extra status :
 > **DECISION**: Dictator appoints MoH (This is not a proposal)  
 
 ## Censor :  
+**1 Parameter** : Senator
 * Must have a prior consul marker  
 * May succeed himself  
 * Is elected automatically if there is no choice left  
 * Temporarily accessible to all senators if no prior consuls present  
 
 ## Prosecutions :  
+**3 Parameters** : Senator, Prosecutor, prosecutor accepts
 * Censor is president  
 * 2 minor or 1 major  
 * Unanimous defeat applies : stepping down means ending prosecutions  
@@ -53,17 +56,29 @@ Extra status :
 > **DECISION**: Prosecutor must accept/reject appointment
 
 ## Governors :
+**2 Parameters** : Senator, Province
 * Recall : There is no such thing as a "recall proposal". A recall is simply a governor proposal for a province that already has a governor, as long as it's not his first term there.
 
+***
+Proposals below are 'other business' : they are optional and can be conducted in any order
+***
+
 ## Concessions :
+** 2X Parameters** : Senator1, Province1, Senator2, Province2, ... ,SenatorX, ProvinceX
+
 * Can be grouped
 * Can only be proposed once per Senate phase, flip them if rejected
 * Land commissioner only if Land Bill is in effect. **Must be removed** at the end of the Senate phase if this condition doesn't apply anymore
 
 ## Land bills :
+**5 Parameters** : Type, Sponsor, Co-Sponsor, Sponsor accepts, Co-Sponsor accepts.
 * Assassination for land bill is a special option possible only during Land Bill vote.
 
 > **DECISION**: Sponsor and Co-Sponsor must accept/reject appointment
+
+## Forces :
+
+## Garrisons :
 
 ## Deploy :
 
