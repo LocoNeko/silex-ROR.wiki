@@ -59,9 +59,8 @@ Extra status :
 **2 Parameters** : Senator, Province
 * Recall : There is no such thing as a "recall proposal". A recall is simply a governor proposal for a province that already has a governor, as long as it's not his first term there.
 
-***
+***  
 Proposals below are 'other business' : they are optional and can be conducted in any order
-***
 
 ## Concessions :
 ** 2X Parameters** : Senator1, Province1, Senator2, Province2, ... ,SenatorX, ProvinceX
