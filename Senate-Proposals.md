@@ -52,3 +52,12 @@ Extra status :
 
 ## Governors :
 * Recall : There is no such thing as a "recall proposal". A recall is simply a governor proposal for a province that already has a governor, as long as it's not his first term there.
+
+## Concessions :
+* Can be grouped
+* Can only be proposed once per Senate phase, flip them if rejected
+* Land commissioner only if Land Bill is in effect. **Must be removed** at the end of the Senate phase if this condition doesn't apply anymore
+
+## Land bills :
+
+> **DECISION**: Sponsor and Co-Sponsor must accept/reject appointment
