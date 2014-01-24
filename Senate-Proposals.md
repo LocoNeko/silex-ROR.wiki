@@ -16,6 +16,8 @@
 * Consul for life (_**Anytime**_ after Consuls elections)
 * Minor  
 
+* Automatic recalls (which are not exactly proposals)
+
 Extra status :
 * Unanimous defeat : tells us to solve the way the Presiding Magistrate handles his defeat before proceeding
 
@@ -59,5 +61,11 @@ Extra status :
 * Land commissioner only if Land Bill is in effect. **Must be removed** at the end of the Senate phase if this condition doesn't apply anymore
 
 ## Land bills :
+* Assassination for land bill is a special option possible only during Land Bill vote.
 
 > **DECISION**: Sponsor and Co-Sponsor must accept/reject appointment
+
+## Deploy :
+
+> **DECISION**: The commander may refuse to go if the force is inadequate. This decision is made before the vote.
+
