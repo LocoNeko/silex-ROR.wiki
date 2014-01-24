@@ -13,7 +13,7 @@
 * Recall Proconsul
 * Recall Pontifex
 * Priests
-* Consul for life
+* Consul for life (_**Anytime**_ after Consuls elections)
 * Minor  
 
 Extra status :
@@ -34,7 +34,7 @@ Extra status :
 * OR Any player with a tribune calls for an election
 * The phase should not change before both the president AND players with tribunes have had a chance to propose a dictator  
 
-> DECISION: Dictator appoints MoH (This is not a proposal)  
+> **DECISION**: Dictator appoints MoH (This is not a proposal)  
 
 ## Censor :  
 * Must have a prior consul marker  
@@ -48,7 +48,7 @@ Extra status :
 * Unanimous defeat applies : stepping down means ending prosecutions  
 * We **must** remove the "corrupt" flag for all senators at that point, in order to be able to set it again during Governors recalls
 
-> DECISION: Prosecutor must accept/reject appointment
+> **DECISION**: Prosecutor must accept/reject appointment
 
 ## Governors :
 * Recall : There is no such thing as a "recall proposal". A recall is simply a governor proposal for a province that already has a governor, as long as it's not his first term there.
