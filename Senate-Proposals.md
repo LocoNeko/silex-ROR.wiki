@@ -46,3 +46,4 @@ Extra status :
 * Censor is president  
 * 2 minor or 1 major  
 * Unanimous defeat applies : stepping down means ending prosecutions  
+* We **must** remove the "corrupt" flag for all senators at that point, in order to be able to set it again during Governors recalls
