@@ -7,7 +7,7 @@ Here is a list of outstanding tasks :
 * Other scenarios
 * Create a "pay ransom" interface in the action_captives.twig screen  
 * Should the layout be moved to jQuery UI (e.g. Swanky purse theme) ?
-* Change logs so that **$user_id** is recorded. That way, if a player looks at the logs, his party & user names can be replaced by "you". This was first corrected the other way around. In order to display log messages properly, user ids should be recorded as {id} and replaced within the log file by passing a list of players to the display function. This list is essentially NOT needed when WRITING the log, just when displaying it.
+* Chat : change "to" list to "everyone" if the message includes everyone.
 
 Nice-to-have / Lower priority :
 
