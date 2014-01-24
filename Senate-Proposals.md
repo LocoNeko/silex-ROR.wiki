@@ -59,27 +59,27 @@ Extra status :
 **2 Parameters** : Senator, Province
 * Recall : There is no such thing as a "recall proposal". A recall is simply a governor proposal for a province that already has a governor, as long as it's not his first term there.
 
-***  
-Proposals below are 'other business' : they are optional and can be conducted in any order
+## Other Business
+Proposals below are optional and can be conducted in any order
 
-## Concessions :
+### Concessions :
 ** 2X Parameters** : Senator1, Province1, Senator2, Province2, ... ,SenatorX, ProvinceX
 
 * Can be grouped
 * Can only be proposed once per Senate phase, flip them if rejected
 * Land commissioner only if Land Bill is in effect. **Must be removed** at the end of the Senate phase if this condition doesn't apply anymore
 
-## Land bills :
+### Land bills :
 **5 Parameters** : Type, Sponsor, Co-Sponsor, Sponsor accepts, Co-Sponsor accepts.
 * Assassination for land bill is a special option possible only during Land Bill vote.
 
 > **DECISION**: Sponsor and Co-Sponsor must accept/reject appointment
 
-## Forces :
+### Forces :
 
-## Garrisons :
+### Garrisons :
 
-## Deploy :
+### Deploy :
 
 > **DECISION**: The commander may refuse to go if the force is inadequate. This decision is made before the vote.
 
