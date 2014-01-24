@@ -8,6 +8,7 @@ Here is a list of outstanding tasks :
 * Create a "pay ransom" interface in the action_captives.twig screen  
 * Should the layout be moved to jQuery UI (e.g. Swanky purse theme) ?
 * Chat : change "to" list to "everyone" if the message includes everyone.
+* Returning governor : Create a flag for Senators, so their status can be known during the Senate phase
 
 Nice-to-have / Lower priority :
 
