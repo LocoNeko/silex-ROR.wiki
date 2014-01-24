@@ -47,3 +47,8 @@ Extra status :
 * 2 minor or 1 major  
 * Unanimous defeat applies : stepping down means ending prosecutions  
 * We **must** remove the "corrupt" flag for all senators at that point, in order to be able to set it again during Governors recalls
+
+> DECISION: Prosecutor must accept/reject appointment
+
+## Governors :
+* Recall : There is no such thing as a "recall proposal". A recall is simply a governor proposal for a province that already has a governor, as long as it's not his first term there.
