@@ -45,7 +45,6 @@ with :
 ### Setup
 
 * Conflicts : change provinces names to provinces numbers
-* Provinces need new properties : 'land', 'fleet', and 'frontier'  
 
 ### Revenue
 
