@@ -14,9 +14,9 @@
 * Recall Proconsul
 * Recall Pontifex
 * Priests
-* Consul for life (_**Anytime**_ after Consuls elections)
+* Consul for life (_**Anytime**_ after Consuls elections)  
 * Minor  
-
+**Not a proposal, but happens during Senate**:  
 * Automatic recalls (which are not exactly proposals)
 
 Extra status :
