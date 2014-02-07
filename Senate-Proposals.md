@@ -48,7 +48,7 @@ Extra status :
 * Temporarily accessible to all senators if no prior consuls present  
 
 ## Prosecutions :  
-**5 Parameters** : Accused senator, Minor or Major , Reason , Prosecutor, Prosecutor accepts
+**4 Parameters** : Accused senator, Reason , Prosecutor, Prosecutor accepts
 * Censor is president  
 * 2 minor or 1 major  
 * Unanimous defeat applies : stepping down means ending prosecutions  
