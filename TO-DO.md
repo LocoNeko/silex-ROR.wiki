@@ -45,8 +45,6 @@ with :
 
 ### Setup
 
-* Conflicts : change provinces names to provinces numbers
-
 ### Revenue
 
 * Remove events that expire at the beginning of the forum phase : Should a flag be created in the event file ?
