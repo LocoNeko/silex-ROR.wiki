@@ -47,7 +47,6 @@ with :
 
 ### Revenue
 
-* Remove events that expire at the beginning of the forum phase : Should a flag be created in the event file ?
 * Rebel legions maintenance.
 
 ### Forum
