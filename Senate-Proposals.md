@@ -57,7 +57,7 @@ Extra status :
 > **DECISION**: Prosecutor must accept/reject appointment
 
 ## Governors :
-**2 Parameters** : Senator, Province
+**2X Parameters** : Senator, Province
 * Recall : There is no such thing as a "recall proposal". A recall is simply a governor proposal for a province that already has a governor, as long as it's not his first term there.
 
 ## Other Business
