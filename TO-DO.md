@@ -9,7 +9,6 @@ Here is a list of outstanding tasks :
 * Should the layout be moved to jQuery UI (e.g. Swanky purse theme) ?
 * Chat : change "to" list to "everyone" if the message includes everyone.
 * Returning governor : Create a flag for Senators, so their status can be known during the Senate phase
-* The killSenator function should be tweaked to target a specific brother in case the killing is not random (e.g. populace killing him following a popular appeal)
 
 Nice-to-have / Lower priority :
 
