@@ -3,7 +3,7 @@ Here is a list of outstanding tasks :
 ### GENERAL :
 
 * Move display logic away from Twig templates and into the Game object : Only forum left (biggest one)
-* Variants : Implement Pontifex first
+* Variants : Pontifex Maximus , Provincial Wars , Rebel governors , Legionary disbandment , Advocates , Passing Laws
 * Other scenarios
 * Create a "pay ransom" interface in the action_captives.twig screen  
 * Should the layout be moved to jQuery UI (e.g. Swanky purse theme) ?
