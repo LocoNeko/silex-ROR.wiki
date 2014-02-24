@@ -38,9 +38,7 @@ Nice-to-have / Lower priority :
 
 * Handle "Era Ends" properly (currently in the discard deck)
 
-### Revenue
-
-* Rebel legions maintenance.
+### Revenue  
 
 ### Forum
 
