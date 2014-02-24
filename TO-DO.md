@@ -11,7 +11,6 @@ Here is a list of outstanding tasks :
 
 Nice-to-have / Lower priority :
 
-* Now that `getSpecificCard()` is done, shouldn't it replace calls to `{foreach party { foreach senator {foreach card}}}` ???
 * In the Game class,use 'public function foobar()' only for the functions called from Action.php, but turn most other functions in the Game object into private functions.  
 
 ### Events
