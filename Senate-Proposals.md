@@ -56,6 +56,9 @@ Extra status :
 
 > **DECISION**: Prior to vote, Prosecutor must accept/reject appointment
 
+Warning : all proposals below are basically optional (Governors elections can be optional if there is provinces but they all already have a governor, in which case, a governor election is a recall)
+This means : always give the opportunity to players other than the HRAO to be able to make proposals.
+
 ## Governors :
 **3X Parameters** : Senator1, SenatorAccepts1, Province1, Senator2, SenatorAccepts2, Province2, ... , SenatorX, SenatorAcceptsX, ProvinceX
 * Recall : There is no such thing as a "recall proposal". A recall is simply a governor proposal for a province that already has a governor, as long as it's not his first term there.
