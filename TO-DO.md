@@ -43,7 +43,6 @@ Nice-to-have / Lower priority :
 ### Forum
 
 * Finish events (forum_rollEvent)
-* Wars and Leaders don't go to forum
 
 ### Population
 
