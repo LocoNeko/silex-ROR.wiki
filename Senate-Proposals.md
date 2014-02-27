@@ -28,7 +28,7 @@ Extra status :
 **4 Parameters** : Senator 1, Senator 2, Rome Consul Senator, Field Consul Senator
 * Propose a pair  
 
-> **DECISION**: Once a pair is accepted, the 2 senators agrees between themselves who will be what, or roll dice if can't agree (This is not a proposal)  
+> **DECISION**: After successful vote, the 2 senators agrees between themselves who will be what, or roll dice if can't agree (This is not a proposal)  
 
 ## Dictator :  
 **2 Parameters** : Senator, MoH
@@ -38,7 +38,7 @@ Extra status :
 * OR Any player with a tribune calls for an election
 * The phase should not change before both the president AND players with tribunes have had a chance to propose a dictator  
 
-> **DECISION**: Dictator appoints MoH (This is not a proposal)  
+> **DECISION**: After vote, Dictator appoints MoH (This is not a proposal)  
 
 ## Censor :  
 **1 Parameter** : Senator
@@ -54,11 +54,14 @@ Extra status :
 * Unanimous defeat applies : stepping down means ending prosecutions  
 * We **must** remove the "corrupt" flag for all senators at that point, in order to be able to set it again during Governors recalls
 
-> **DECISION**: Prosecutor must accept/reject appointment
+> **DECISION**: Prior to vote, Prosecutor must accept/reject appointment
 
 ## Governors :
-**2X Parameters** : Senator1, Province1, Senator2, Province2, ... ,SenatorX, ProvinceX
+**3X Parameters** : Senator1, SenatorAccepts1, Province1, Senator2, SenatorAccepts2, Province2, ... , SenatorX, SenatorAcceptsX, ProvinceX
 * Recall : There is no such thing as a "recall proposal". A recall is simply a governor proposal for a province that already has a governor, as long as it's not his first term there.
+* The SenatorAccepts parameter is only used if the governor is a returning governor AND there is other choices than him.
+
+> **DECISION**: Prior to vote, the Senator must consent to the governorship if he is a returning governor AND there is other choices than him.  
 
 ## Other Business
 Proposals below are optional and can be conducted in any order
@@ -74,7 +77,7 @@ Proposals below are optional and can be conducted in any order
 **5 Parameters** : Type, Sponsor, Co-Sponsor, Sponsor accepts, Co-Sponsor accepts.
 * Assassination for land bill is a special option possible only during Land Bill vote.
 
-> **DECISION**: Sponsor and Co-Sponsor must accept/reject appointment
+> **DECISION**: Before vote, Sponsor and Co-Sponsor must accept/reject appointment
 
 ### Forces :
 
