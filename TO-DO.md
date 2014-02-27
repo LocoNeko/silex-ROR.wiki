@@ -8,6 +8,7 @@ Here is a list of outstanding tasks :
 * Should the layout be moved to jQuery UI (e.g. Swanky purse theme) ?
 * Returning governor : Create a flag for Senators, so their status can be known during the Senate phase
 * Laws
+* Solo & 2P games
 
 Nice-to-have / Lower priority :
 
