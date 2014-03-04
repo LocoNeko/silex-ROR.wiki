@@ -69,7 +69,7 @@ This means : always give the opportunity to players other than the HRAO to make 
 ## Governors :
 **3X Parameters** : Senator1, SenatorAccepts1, Province1, Senator2, SenatorAccepts2, Province2, ... , SenatorX, SenatorAcceptsX, ProvinceX
 * Recall : There is no such thing as a "recall proposal". A recall is simply a governor proposal for a province that already has a governor, as long as it's not his first term there.
-* The SenatorAccepts parameter is only used if the governor is a returning governor AND there is other choices than him. Possible values : NULL - not yet set , TRUE - Accepts , FALSE - Refuses , 'NA' - Not applicable (this is not a returning governor)
+* The SenatorAccepts parameter is only used if the governor is a returning governor AND there is other choices than him. Possible values : 'PENDING' - not yet set , 'NA' - Not applicable (this is not a returning governor) , TRUE - Accepts , FALSE - Refuses
 
 > **DECISION**: Prior to vote, the Senator must consent to the governorship if he is a returning governor AND there is other choices than him.  
 
