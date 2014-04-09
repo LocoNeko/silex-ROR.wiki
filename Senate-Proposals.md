@@ -104,10 +104,7 @@ Proposals below are optional and can be conducted in any order
 > **DECISION**: The commander may refuse to go if the force is inadequate. This decision is made before the vote.
 
 ## Assassin Prosecution :  
-_This one is special, it happens on a ad hoc basis_
-**5 Parameters** : Accused senator, Reason , Prosecutor, Prosecutor accepts (boolean), Popular appeal (boolean)
+_This one is special, it happens on a ad hoc basis_  
+**1 Parameter** : Accused senator
 * Censor is president  
-* 2 minor or 1 major  
-* Unanimous defeat applies : stepping down means ending prosecutions  
-* We **must** remove the "corrupt" flag for all senators at that point, in order to be able to set it again during Governors recalls
-> **DECISION**: Prior to vote, Prosecutor must accept/reject appointment
+* No prosecutor
