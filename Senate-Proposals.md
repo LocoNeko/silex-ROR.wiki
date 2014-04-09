@@ -66,7 +66,7 @@ Extra status :
 
 ***
 
-**Warning : all proposals below are basically optional (Governors elections can be optional if there is provinces but they all already have a governor, in which case, a governor election is a recall)
+**Warning : all proposals below are basically optional (Governors elections can be optional if there is provinces but they all already have a governor, in which case, a governor election is a recall)  
 This means : always give the opportunity to players other than the HRAO to make proposals.**
 
 ***
