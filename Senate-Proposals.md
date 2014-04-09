@@ -108,3 +108,5 @@ _This one is special, it happens on a ad hoc basis_
 **1 Parameter** : Accused senator
 * Censor is president  
 * No prosecutor
+
+## Automatic Recalls :  
