@@ -56,21 +56,12 @@ Extra status :
 * Unanimous defeat applies : stepping down means ending prosecutions  
 * We **must** remove the "corrupt" flag for all senators at that point, in order to be able to set it again during Governors recalls
 
-## Prosecutions :  
-**5 Parameters** : Accused senator, Reason , Prosecutor, Prosecutor accepts (boolean), Popular appeal (boolean)
-* Censor is president  
-* 2 minor or 1 major  
-* Unanimous defeat applies : stepping down means ending prosecutions  
-* We **must** remove the "corrupt" flag for all senators at that point, in order to be able to set it again during Governors recalls
-
-
 ***
 
 **Warning : all proposals below are basically optional (Governors elections can be optional if there is provinces but they all already have a governor, in which case, a governor election is a recall)  
 This means : always give the opportunity to players other than the HRAO to make proposals.**
 
 ***
-
 
 ## Governors :
 **3X Parameters** : Senator1, SenatorAccepts1, Province1, Senator2, SenatorAccepts2, Province2, ... , SenatorX, SenatorAcceptsX, ProvinceX
