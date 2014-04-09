@@ -96,7 +96,7 @@ Proposals below are optional and can be conducted in any order
 
 ## Assassin Prosecution :  
 _This one is special, it happens on a ad hoc basis_  
-**1 Parameter** : Accused senator
+**1 Parameter** : Party of the assassin
 * Censor is president  
 * No prosecutor
 
