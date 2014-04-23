@@ -33,9 +33,9 @@ Extra status :
 > **DECISION**: After successful vote, the 2 senators agrees between themselves who will be what, or roll dice if can't agree (This is not a proposal)  
 
 ## Dictator :  
-**2 Parameters** : Senator, MoH
+**3 Parameters** : Senator, Appointment, MoH
 * First of all, conditions must be fulfilled (3+ active wars OR 1 war of 20+ strength)  
-* Both consuls agree to appoint (This is not a proposal)  
+* Both consuls agree to appoint : This is not a normal proposal, the Appointment flag is set to TRUE  
 * OR President calls for an election  
 * OR Any player with a tribune calls for an election
 * The phase should not change before both the president AND players with tribunes have had a chance to propose a dictator  
