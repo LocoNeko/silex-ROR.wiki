@@ -2,11 +2,9 @@ Here is a list of outstanding tasks :
 
 ### GENERAL :
 
-* Move display logic away from Twig templates and into the Game object : Only forum left (biggest one)
 * Variants : Pontifex Maximus , Provincial Wars , Rebel governors , Legionary disbandment , Advocates , Passing Laws
 * Other scenarios
 * Should the layout be moved to jQuery UI (e.g. Swanky purse theme) ?
-* Returning governor : Create a flag for Senators, so their status can be known during the Senate phase
 * Laws
 * Solo & 2P games
 
@@ -48,8 +46,6 @@ Nice-to-have / Lower priority :
 ### Population
 
 ### Senate
-* Finish Voting  
-* Handle Assassination  
 * Handle tribunes  
 * Repopulating Rome to be checked after each death (assassination, major prosecution, special assassination prosecution) and governor election
 * Finally, handle all types of proposals  
