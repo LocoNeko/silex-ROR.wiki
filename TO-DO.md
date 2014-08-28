@@ -2,7 +2,6 @@ Here is a list of outstanding tasks :
 
 ### GENERAL :
 
-* Correct issue : Party 'Leader' should be 'leaderID' otherwise, information is repeated which means the data is duplicated (The same senator object is copied once in party->senators->cards and once in party->leader)
 * Variants : Pontifex Maximus , Provincial Wars , Rebel governors , Legionary disbandment , Advocates , Passing Laws
 * Other scenarios
 * Should the layout be moved to jQuery UI (e.g. Swanky purse theme) ?
