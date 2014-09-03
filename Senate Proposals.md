@@ -86,7 +86,7 @@ Proposals below are optional and can be conducted in any order
 * Co-Sponsor : There is no Co-Sponsor for a repeal
 * Assassination for land bill is a special option possible only during Land Bill vote.
 
-> **DECISION**: Before vote, Sponsor and Co-Sponsor must accept/reject appointment
+> **DECISION**: Before vote, Sponsor and Co-Sponsor must accept/reject appointment. In case of a repeal, there is no Co-Sponsor
 
 ### Forces :
 
