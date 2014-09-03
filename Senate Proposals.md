@@ -82,7 +82,7 @@ Proposals below are optional and can be conducted in any order
 
 ### Land bills :
 **5 Parameters** : Type, Sponsor, Co-Sponsor, Sponsor accepts, Co-Sponsor accepts.
-* Type : groups passing land bills (types 1 , 2 or 3) and repeals (types -1 , -2 or -3)
+* Type : groups passing land bills (types 1 , 2 or 3) and repeals (types -2 or -3, there is no repeals of type -1)
 * Co-Sponsor : There is no Co-Sponsor for a repeal
 * Assassination for land bill is a special option possible only during Land Bill vote.
 
