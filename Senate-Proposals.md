@@ -5,7 +5,7 @@
 * Censor
 * Prosecutions
 * Governors  
-**Other business** (_can be proposed in any order, senate can be adjourned any-time_) :  
+**Other business** (_can be proposed in any order, senate can be adjourned anytime_) :  
 * Concessions
 * Land bills
 * Forces
