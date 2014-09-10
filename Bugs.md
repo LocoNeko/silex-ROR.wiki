@@ -11,10 +11,10 @@ Just after the Censor was nominated, an assassination attempt is made, and the S
 
 Solution : Change senate_setSubPhaseBack() to simply look at the latest proposal with an outcome equal to TRUE. Then handle the following cases:
 
-1. Prosecutions : (the next sub phase is 'Governors' or 'Other business' depending on the availability of provinces)
+1. _Prosecutions_ : (the next sub phase is 'Governors' or 'Other business' depending on the availability of provinces)
 
-2. Dictator : next sub phase is 'Censor', handle auto election there, too
+2. _Dictator_ : next sub phase is 'Censor', handle auto election there, too
 
-3. Assassin Prosecution : sub phase just after whichever is the latest non 'Assassin Prosecution' proposal
+3. _Assassin Prosecution_ : sub phase just after whichever is the latest non 'Assassin Prosecution' proposal
 
 
