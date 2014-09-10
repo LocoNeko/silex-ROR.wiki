@@ -9,7 +9,8 @@ An option looks selected but is actually not, leading to weird results. _e.g. In
 
 Just after the Censor was nominated, an assassination attempt is made, and the Senate phase goes back to Consuls election
 
-Solution : Change senate_setSubPhaseBack() to simply look at the latest proposal with an outcome equal to TRUE. Then handle the following cases :
+Solution : Change senate_setSubPhaseBack() to simply look at the latest proposal with an outcome equal to TRUE. Then handle the following cases:
+
 1. Prosecutions : (the next sub phase is 'Governors' or 'Other business' depending on the availability of provinces)
 
 2. Dictator : next sub phase is 'Censor', handle auto election there, too
