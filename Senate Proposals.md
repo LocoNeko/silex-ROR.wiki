@@ -106,7 +106,7 @@ Proposals below are optional and can be conducted in any order
 ### Priests :
 
 ### Consul for life :
-** 1 Parameter ** : SenatorID
+**1 Parameter** : Senator
 
 ### Minor :
 > **DECISION**: The commander may refuse to go if the force is inadequate. This decision is made before the vote.
