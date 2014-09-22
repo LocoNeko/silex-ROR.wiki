@@ -24,7 +24,7 @@
 Extra status :
 * Unanimous defeat : tells us to solve the way the Presiding Magistrate handles his defeat before proceeding
 
-# Details :
+***
 
 ## Consuls.
 **4 Parameters** : Senator 1, Senator 2, Rome Consul Senator, Field Consul Senator
@@ -71,6 +71,8 @@ This means : always give the opportunity to players other than the HRAO to make 
 
 > **DECISION**: Prior to vote, the Senator must consent to the governorship if he is a returning governor AND there is other choices than him.  
 
+***
+
 ## Other Business
 Proposals below are optional and can be conducted in any order
 
@@ -96,6 +98,8 @@ Proposals below are optional and can be conducted in any order
 ### Deploy :
 
 > **DECISION**: The commander may refuse to go if the force is inadequate. This decision is made before the vote.
+
+***
 
 ## Assassin Prosecution :  
 _This one is special, it happens on a ad hoc basis_  
