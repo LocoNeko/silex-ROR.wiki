@@ -99,6 +99,15 @@ Proposals below are optional and can be conducted in any order
 
 ### Deploy :
 
+### Recall Proconsul :
+
+### Recall Pontifex :
+
+### Priests :
+
+### Consul for life :
+
+### Minor :
 > **DECISION**: The commander may refuse to go if the force is inadequate. This decision is made before the vote.
 
 ***
