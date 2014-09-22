@@ -26,6 +26,8 @@ Extra status :
 
 ***
 
+# Mandatory Proposals
+
 ## Consuls.
 **4 Parameters** : Senator 1, Senator 2, Rome Consul Senator, Field Consul Senator
 * Propose a pair  
@@ -73,7 +75,7 @@ This means : always give the opportunity to players other than the HRAO to make 
 
 ***
 
-## Other Business
+# Other Business
 Proposals below are optional and can be conducted in any order
 
 ### Concessions :
@@ -100,6 +102,7 @@ Proposals below are optional and can be conducted in any order
 > **DECISION**: The commander may refuse to go if the force is inadequate. This decision is made before the vote.
 
 ***
+# Special Proposals  
 
 ## Assassin Prosecution :  
 _This one is special, it happens on a ad hoc basis_  
