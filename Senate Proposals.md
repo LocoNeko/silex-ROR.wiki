@@ -34,7 +34,7 @@ Extra status :
 * Propose a pair  
 * The pair is always recorded with SenatorIDs sorted alphabetically, in order to identify (1,2) and (2,1) as equal
 
-> **DECISION**: After successful vote, the 2 senators agrees between themselves who will be what, or roll dice if can't agree (This is not a proposal)  
+> **DECISION**: After successful vote, the 2 senators agree between themselves who will be what, or roll dice if they can't agree (This is not a proposal)  
 
 ## Dictator :  
 **3 Parameters** : Senator, Appointment, MoH
