@@ -78,6 +78,7 @@ This means : always give the opportunity to players other than the HRAO to make 
 **No Parameters**
 The chance to make this proposal must be given to every party with a ProposalHow (President, Tribune) but only in the case Event 176 "Rhodian Maritime Alliance/Increased Rhodian Involvement" is in play.  
 
+
 ***
 
 # Other Business
