@@ -5,6 +5,7 @@
 * Censor
 * Prosecutions
 * Governors  
+* Rhodes
 **Other business** (_can be proposed in any order, senate can be adjourned anytime_) :  
 * Concessions
 * Land bills
@@ -72,6 +73,10 @@ This means : always give the opportunity to players other than the HRAO to make 
 * The SenatorAccepts parameter is only used if the governor is a returning governor AND there is other choices than him. Possible values : 'PENDING' - not yet set , 'NA' - Not applicable (this is not a returning governor) , TRUE - Accepts , FALSE - Refuses
 
 > **DECISION**: Prior to vote, the Senator must consent to the governorship if he is a returning governor AND there is other choices than him.  
+
+## Rhodes :
+**No Parameters**
+The chance to make this proposal must be given to every party with a ProposalHow (President, Tribune) but only in the case Event 176 "Rhodian Maritime Alliance/Increased Rhodian Involvement" is in play.
 
 ***
 
