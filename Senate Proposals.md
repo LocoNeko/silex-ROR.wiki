@@ -1,4 +1,4 @@
-16 Types of proposals :  
+19 Types of proposals :  
 * Consuls
 * Pontifex Maximus
 * Dictator
