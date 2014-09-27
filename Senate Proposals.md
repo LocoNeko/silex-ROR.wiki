@@ -18,7 +18,7 @@
 * Consul for life (_**Anytime**_ after Consuls elections)  
 * Minor  
 **Special proposals**
-* Assassin Prosecution
+* Assassin Prosecution  
 **Not a proposal, but happens during Senate**:  
 * Automatic recalls (which are not exactly proposals)
 
