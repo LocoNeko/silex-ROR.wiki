@@ -6,6 +6,7 @@
 * Prosecutions
 * Governors  
 * Rhodes  
+
 **Other business** (_can be proposed in any order, senate can be adjourned anytime_) :  
 * Concessions
 * Land bills
@@ -17,10 +18,12 @@
 * Priests
 * Consul for life (_**Anytime**_ after Consuls elections)  
 * Minor  
-**Special proposals**
+
+**Special proposals**:
 * Assassin Prosecution  
+  
 **Not a proposal, but happens during Senate**:  
-* Automatic recalls (which are not exactly proposals)
+* Automatic recalls (which are not exactly proposals)  
 
 Extra status :
 * Unanimous defeat : tells us to solve the way the Presiding Magistrate handles his defeat before proceeding
