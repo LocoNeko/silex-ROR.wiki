@@ -102,10 +102,8 @@ Proposals below are optional and can be conducted in any order
 > **DECISION**: Before vote, Sponsor and Co-Sponsor must accept/reject appointment. In case of a repeal, there is no Co-Sponsor
 
 ### Forces :
-**X Parameters** : Of the form STX, where
-* S : is R or D (recruit or disband)
-* T : is L or F (L for legion, F for fleet)
-* X : is a number from 1 to 25  
+**50 Parameters** : The first 25 for Legions, the last 25 for fleets
+* Value : R for recruit, D for disband
 
 ### Garrisons :
 
