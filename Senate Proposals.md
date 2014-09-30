@@ -103,7 +103,7 @@ Proposals below are optional and can be conducted in any order
 
 ### Forces :
 **X Parameters** : Of the form STX, where
-* S : is + or - (recruit or disband)
+* S : is R or D (recruit or disband)
 * T : is L or F (L for legion, F for fleet)
 * X : is a number from 1 to 25  
 
