@@ -102,8 +102,10 @@ Proposals below are optional and can be conducted in any order
 > **DECISION**: Before vote, Sponsor and Co-Sponsor must accept/reject appointment. In case of a repeal, there is no Co-Sponsor
 
 ### Forces :
-**50 Parameters** : The first 25 for Legions, the last 25 for fleets
-* Value : R for recruit, D for disband
+**X Parameters** : Format is XYZ where
+* X : L for Legion, F for Fleet
+* Y : Number of the Fleet or Legion from 1 to 25 
+* Z : R for recruit, D for disband
 
 ### Garrisons :
 
