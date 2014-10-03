@@ -13,7 +13,7 @@
 * Forces
 * Garrison
 * Deploy
-* Recall Proconsul
+* Recall
 * Recall Pontifex
 * Priests
 * Consul for life (_**Anytime**_ after Consuls elections)  
@@ -110,8 +110,16 @@ Proposals below are optional and can be conducted in any order
 ### Garrisons :
 
 ### Deploy :
+**5X Parameters** : Commander, List of legions, List of Fleets, Conflict, Consent
+* Commander : SenatorID of the commander
+* List of legions : A list of legion numbers, separated by ','
+* List of fleets : A list of fleet numbers, separated by ','
+* Conflict : The card ID of an Active, Imminent, or Inactive Conflict
+* Consent : Whether or not the Commander agrees to be sent without the minimum forces (NULL if not applicable)
 
-### Recall Proconsul :
+> **DECISION** : The Commander's consent, if applicable. 
+
+### Recall :
 
 ### Recall Pontifex :
 
