@@ -25,7 +25,7 @@
 **Not a proposal, but happens during Senate**:  
 * Automatic recalls (which are not exactly proposals)  
 
-Extra status :
+**Extra status** :
 * Unanimous defeat : tells us to solve the way the Presiding Magistrate handles his defeat before proceeding
 
 ***
