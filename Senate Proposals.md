@@ -113,8 +113,8 @@ Proposals below are optional and can be conducted in any order
 **5X Parameters** : Commander, Conflict, List of legions, List of Fleets, Consent
 * Commander : SenatorID of the commander
 * Conflict : The card ID of an Active, Imminent, Unprosecuted or Inactive Conflict
-* List of legions : A list of legion numbers, separated by ','
-* List of fleets : A list of fleet numbers, separated by ','
+* List of legions : A number of regular legions, A number of veteran legions, and an optional list of specific veteran legions to send, all separated by ','
+* List of fleets : A number of fleets
 * Consent : Whether or not the Commander agrees to be sent without the minimum forces (NULL if not applicable)
 
 > **DECISION** : The Commander's consent, if applicable. 
