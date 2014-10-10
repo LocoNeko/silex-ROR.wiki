@@ -102,10 +102,13 @@ Proposals below are optional and can be conducted in any order
 > **DECISION**: Before vote, Sponsor and Co-Sponsor must accept/reject appointment. In case of a repeal, there is no Co-Sponsor
 
 ### Forces :
-**X Parameters** : Format is XYZ where
-* X : L for Legion, F for Fleet
-* Y : Number of the Fleet or Legion from 1 to 25 
-* Z : R for recruit, D for disband
+**X Parameters** : Legions , Fleets , Disband Regulars , Disband Veterans , Disband Fleets , Disband specific veterans
+* Legions : A number of Legions to recruit
+* Fleets : A number of Fleets to recruit
+* Disband Regulars : A number of regular legions to disband
+* Disband Veterans : A number of veteran legions (without loyalty) to disband
+* Disband Fleets : A number of fleets to disband
+* Disband specific veterans : A list of legion numbers separated by ',' each being a veteran legion loyal to a specific Senator
 
 ### Garrisons :
 
