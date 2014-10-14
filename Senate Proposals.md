@@ -118,7 +118,7 @@ Proposals below are optional and can be conducted in any order
 * Conflict : The card ID of an Active, Imminent, Unprosecuted or Inactive Conflict
 * List of legions : A number of regular legions, A number of veteran legions, and an optional list of specific veteran legions to send, all separated by ','
 * Number of fleets : A number of fleets
-* Consent : Whether or not the Commander agrees to be sent without the minimum forces (NULL if not applicable)
+* Consent : Whether or not the Commander(s) agree to be sent without the minimum forces. NULL by default, FALSE if at least one commander refused, otherwise a list of user_ids of commanders who accepted separated by ','
 
 > **DECISION** : The Commander's consent, if applicable. 
 
