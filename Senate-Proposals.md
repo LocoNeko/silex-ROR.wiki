@@ -14,6 +14,7 @@
 * Garrison
 * Deploy
 * Recall
+* Reinforce
 * Recall Pontifex
 * Priests
 * Consul for life (_**Anytime**_ after Consuls elections)  
@@ -123,6 +124,8 @@ Proposals below are optional and can be conducted in any order
 > **DECISION** : The Commander's consent, if applicable. 
 
 ### Recall :
+
+### Reinforce :
 
 ### Recall Pontifex :
 
