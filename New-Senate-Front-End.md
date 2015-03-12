@@ -11,17 +11,21 @@ All this should happen in one Form in the _**action_senate.twig**_ template
 senate_view :
 The output is an array of elements with the following format :
 ```
+Elements
 {
     Type       => Label , card slot , drop down 
     Position   => The number of a display block 
     Value      => Text for labels or card slots
-    Validation => For card slots :
-                  an array of card ids the card slot can accept
-               => For drop down lists :
-                  an array of values
     Parameter  => To which parameter this element should be mapped.
                   If several elements map to the same parameter,
                   the results should be separated by ',' 
+}
+Validation
+{
+    Key        => To which element above it applies to
+    Values     => an array of valid values :
+                 Card ids for card slots
+                 {Value , Text} for drop down list
 }
 ```
 
