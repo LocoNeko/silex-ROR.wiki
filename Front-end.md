@@ -50,3 +50,8 @@ function handleDropEvent( event, ui ) {
     $(this).append(clonedDraggable);
 }
 ```
+
+This function :
+* Creates a clone of the dragged card (otherwise the helper would be destroyed on drop)
+* Adjusts the margin so the dragged element snaps nicely into place
+* Puts the cloned card inside the slot
