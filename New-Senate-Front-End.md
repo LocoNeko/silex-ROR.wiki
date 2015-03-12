@@ -11,7 +11,7 @@ All this should happen in one Form in the _**action_senate.twig**_ template
 senate_view :
 The output is an array of elements with the following format :
 ```
-**Elements**
+Elements
 {
     Type       => Label , card slot , drop down 
     Position   => The number of a display block 
@@ -22,7 +22,7 @@ The output is an array of elements with the following format :
                   the results should be separated by ',' 
 }
 
-**Validation**
+Validation
 {
     Key        => To which element above it applies to
     Test       => in|out|different
