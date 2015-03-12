@@ -10,7 +10,14 @@ We also need to :
 
 For this, we will use jQuery draggable & droppable, and cards being dragged and dropped will be cloned helpers.
 
-The JS code to init is :
+First, we trigger the init function :
+* make all div elements with an ID starting with "Card_" draggable
+* Make all div elements with an ID starting with "CardSlot_" droppable
+* Create a clone helper, so the dragged card stays in place but a clone is dragged
+* Correct a common bug where the helper is offset when dragged
+* Change the cursor to "move" when dragging
+* Assign a "handleDropevent" function to the receiving card slots
+
 ```
 function init() {
     $('div[id^="Card_"]').each(function() {
@@ -34,15 +41,13 @@ function init() {
 }
 ```
 
-This init function will :
-* make all div elements with an ID starting with "Card_" draggable
-* Make all div elements with an ID starting with "CardSlot_" droppable
-* Create a clone helper, so the dragged card stays in place but a clone is dragged
-* Correct a common bug where the helper is offset when dragged
-* Change the cursor to "move" when dragging
-* Assign a "handleDropevent" function to the receiving card slots
-
 Upon dropping, the receiving cards will trigger the handleDropevent function :
+
+* Removes any card that might already be in the slot
+* Creates a clone of the dragged card (otherwise the helper would be destroyed on drop)
+* Adjusts the margin so the dragged element snaps nicely into place
+* Puts the cloned card inside the slot
+
 ```
 function handleDropEvent( event, ui ) {
     $(event.target).find('div[id^="Card_"]').remove();
@@ -51,9 +56,3 @@ function handleDropEvent( event, ui ) {
     $(this).append(clonedDraggable);
 }
 ```
-
-This function :
-* Removes any card that might already be in the slot
-* Creates a clone of the dragged card (otherwise the helper would be destroyed on drop)
-* Adjusts the margin so the dragged element snaps nicely into place
-* Puts the cloned card inside the slot
