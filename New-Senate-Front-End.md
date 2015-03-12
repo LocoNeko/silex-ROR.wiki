@@ -39,7 +39,9 @@ when test is 'different' : This element must be different
 
 ### Consuls
 
-* 'label' , 1 , 'Nominate for consularship' , NULL , NULL
-* 'card slot' , 2 , 'First Senator' , array of eligible senators card IDs , 0
-* 'card slot' , 2 , 'Second Senator' , array of eligible senators card IDs , 1
+Elements
+* 0 => 'label' , 1 , 'Nominate for consularship' , NULL
+* 1 => 'card slot' , 2 , 'First Senator' , 0
+* 2 => 'card slot' , 2 , 'Second Senator' , 1
+Validation
 
