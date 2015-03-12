@@ -11,25 +11,23 @@ We also need to :
 For this, we will use jQuery draggable & droppable, and cards being dragged and dropped will be cloned helpers.
 
 The JS code to init is :
-`
 function init() {
-            $('div[id^="Card_"]').each(function() {
-                $(this).draggable({
-                    scroll:true,
-                    start: function (event, ui) {
-                       $(this).data("startingScrollTop",window.pageYOffset);
-                    },
-                    drag: function(event,ui){
-                       var st = parseInt($(this).data("startingScrollTop"));
-                       ui.position.top -= st;
-                    },
-                    cursor: 'move' ,
-                    //snap: '.sprite-CardSlot',
-                    helper: 'clone'
-                });
-            });
+           $('div[id^="Card_"]').each(function() { 
+                $(this).draggable({ 
+                    scroll:true, 
+                    start: function (event, ui) { 
+                       $(this).data("startingScrollTop",window.pageYOffset); 
+                    }, 
+                    drag: function(event,ui){ 
+                       var st = parseInt($(this).data("startingScrollTop")); 
+                       ui.position.top -= st; 
+                    }, 
+                    cursor: 'move' , 
+                    //snap: '.sprite-CardSlot', 
+                    helper: 'clone' 
+                }); 
+            }); 
             $('div[id^="CardSlot"]').droppable( {
                 drop: handleDropEvent
             } );
         }
-`
