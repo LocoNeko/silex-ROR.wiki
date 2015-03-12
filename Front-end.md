@@ -33,3 +33,11 @@ function init() {
     } );
 }
 ```
+
+This init function will :
+* make all div elements with an ID starting with "Card_" draggable
+* Make all div elements with an ID starting with "CardSlot_" droppable
+* Create a clone helper, so the dragged card stays in place but a clone is dragged
+* Correct a common bug where the helper is offset when dragged
+* Change the cursor to "move" when dragging
+* Assign a "handleDropevent" function to the receiving card slots
