@@ -43,5 +43,9 @@ Elements
 * 0 => 'label' , 1 , 'Nominate for consularship' , NULL
 * 1 => 'card slot' , 2 , 'First Senator' , 0
 * 2 => 'card slot' , 2 , 'Second Senator' , 1
-Validation
 
+Validation
+* 0 => 1 , 'in' , array of eligible senators card IDs
+* 1 => 2 , 'in' , array of eligible senators card IDs
+* 2 => 1 , 'different' , 2
+* 3 => 2 , 'different' , 1
