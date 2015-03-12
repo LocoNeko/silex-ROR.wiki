@@ -11,7 +11,7 @@ We also need to :
 For this, we will use jQuery draggable & droppable, and cards being dragged and dropped will be cloned helpers.
 
 First, we trigger the init function :
-* make all div elements with an ID starting with "Card_" draggable
+* Make all div elements with an ID starting with "Card_" draggable
 * Make all div elements with an ID starting with "CardSlot_" droppable
 * Create a clone helper, so the dragged card stays in place but a clone is dragged
 * Correct a common bug where the helper is offset when dragged
@@ -41,7 +41,7 @@ function init() {
 }
 ```
 
-Upon dropping, the receiving cards will trigger the handleDropevent function :
+On drop, the receiving cards will trigger the handleDropEvent function :
 
 * Removes any card that might already be in the slot
 * Creates a clone of the dragged card (otherwise the helper would be destroyed on drop)
