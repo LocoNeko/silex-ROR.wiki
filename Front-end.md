@@ -45,6 +45,7 @@ This init function will :
 Upon dropping, the receiving cards will trigger the handleDropevent function :
 ```
 function handleDropEvent( event, ui ) {
+    $(event.target).find('div[id^="Card_"]').remove();
     var clonedDraggable = ui.draggable.clone();
     clonedDraggable.css({'margin-left':'0px'});
     $(this).append(clonedDraggable);
@@ -52,6 +53,7 @@ function handleDropEvent( event, ui ) {
 ```
 
 This function :
+* Removes any card that might already be in the slot
 * Creates a clone of the dragged card (otherwise the helper would be destroyed on drop)
 * Adjusts the margin so the dragged element snaps nicely into place
 * Puts the cloned card inside the slot
