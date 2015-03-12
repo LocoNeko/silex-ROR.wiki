@@ -27,7 +27,7 @@ The output is an array of elements with the following format :
 
 ### Consuls
 
-'label' , 1 , 'Nominate for consularship' , NULL , NULL
-'card slot' , 2 , 'First Senator' , array of eligible senators card IDs , 0
-'card slot' , 2 , 'Second Senator' , array of eligible senators card IDs , 1
+1. 'label' , 1 , 'Nominate for consularship' , NULL , NULL
+2. 'card slot' , 2 , 'First Senator' , array of eligible senators card IDs , 0
+3. 'card slot' , 2 , 'Second Senator' , array of eligible senators card IDs , 1
 
