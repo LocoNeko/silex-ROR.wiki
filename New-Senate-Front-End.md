@@ -14,7 +14,7 @@ The output is an array of elements with the following format :
 {
     Type       => Label , card slot , drop down 
     Position   => The number of a display block 
-    Value      => Text for labels 
+    Value      => Text for labels or card slots
     Validation => For card slots :
                   an array of card ids the card slot can accept
                => For drop down lists :
@@ -24,3 +24,10 @@ The output is an array of elements with the following format :
                   the results should be separated by ',' 
 }
 ```
+
+### Consuls
+
+'label' , 1 , 'Nominate for consularship' , NULL , NULL
+'card slot' , 2 , 'First Senator' , array of eligible senators card IDs , 0
+'card slot' , 2 , 'Second Senator' , array of eligible senators card IDs , 1
+
