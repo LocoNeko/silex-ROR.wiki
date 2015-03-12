@@ -41,3 +41,12 @@ This init function will :
 * Correct a common bug where the helper is offset when dragged
 * Change the cursor to "move" when dragging
 * Assign a "handleDropevent" function to the receiving card slots
+
+Upon dropping, the receiving cards will trigger the handleDropevent function :
+```
+function handleDropEvent( event, ui ) {
+    var clonedDraggable = ui.draggable.clone();
+    clonedDraggable.css({'margin-left':'0px'});
+    $(this).append(clonedDraggable);
+}
+```
