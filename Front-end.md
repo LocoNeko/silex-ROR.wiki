@@ -11,7 +11,8 @@ We also need to :
 For this, we will use jQuery draggable & droppable, and cards being dragged and dropped will be cloned helpers.
 
 The JS code to init is :
-`function init() {
+`
+function init() {
             $('div[id^="Card_"]').each(function() {
                 $(this).draggable({
                     scroll:true,
@@ -30,4 +31,5 @@ The JS code to init is :
             $('div[id^="CardSlot"]').droppable( {
                 drop: handleDropEvent
             } );
-        }`
+        }
+`
