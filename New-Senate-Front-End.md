@@ -33,7 +33,8 @@ The output is an array of elements with the following format :
 }
 when test is 'in' : The value must be in the values list
 when test is 'out' : The value must not be in the values list
-when test is 'different' : This element must be different than the element in 'values'  
+when test is 'different' : This element must be different
+                           than the element in 'values'  
 ```
 
 ### Consuls
