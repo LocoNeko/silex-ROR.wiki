@@ -4,4 +4,4 @@ This project was aimed at making a fully playable online version of the board ga
 
 This version is not under active development any more.
 
-Please go to [The Republic of Rome] (https://github.com/LocoNeko/The-Republic-of-Rome) for the active project.
+Please go to [The Republic of Rome] (https://github.com/LocoNeko/The-Republic-of-Rome/wiki) for the active project.
